@@ -15,6 +15,9 @@ about:
   image-shape: rounded
   image-width: 15em
   links:
+    - icon: envelope
+      text: Email
+      href: mailto:etienne.comperat@sciencespo.fr
     - icon: github
       text: Github
       href: https://github.com/ecomperat
@@ -22,7 +25,7 @@ about:
       text: LinkedIn
       href: https://www.linkedin.com/in/%C3%A9tienne-comp%C3%A9rat-a22850242/
     - text: "<b>Sciences Po</b>"
-      href: https://www.sciencespo.fr/
+      href: https://www.sciencespo.fr/department-economics/directory/comperat-etienne/
 format:
   html:
     body-classes: home-compact
